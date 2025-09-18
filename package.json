@@ -1,0 +1,29 @@
+{
+  "name": "speech_ass",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Murali9720/SAOPENAIREALTIMEAPINODE.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/formbody": "^8.0.0",
+    "@fastify/websocket": "^11.0.0",
+    "dotenv": "^16.4.5",
+    "fastify": "^5.0.0",
+    "ngrok": "^5.0.0-beta.2",
+    "ws": "^8.18.0"
+  },
+  "bugs": {
+    "url": "https://github.com/Murali9720/SAOPENAIREALTIMEAPINODE/issues"
+  },
+  "homepage": "https://github.com/Murali9720/SAOPENAIREALTIMEAPINODE#readme"
+}
